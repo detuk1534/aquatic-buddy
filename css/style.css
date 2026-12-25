@@ -504,3 +504,76 @@ p {
     }
 
 }
+
+/* AQUATIC-BUDDY FOOTER */
+
+.site-footer {
+    background: #041522;
+    padding: 55px 40px 20px;
+    border-top: 2px solid #20D6C7;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer-about h2 {
+    color: white;
+    font-size: 28px;
+}
+
+.footer-about h2 span {
+    color: #20D6C7;
+}
+
+.footer-container h3 {
+    color: #20D6C7;
+    margin-bottom: 20px;
+}
+
+.footer-container p {
+    color: #D5F5F5;
+    font-size: 15px;
+}
+
+.footer-links a,
+.footer-contact a {
+    display: block;
+    color: #D5F5F5;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #20D6C7;
+}
+
+.footer-bottom {
+    border-top: 1px solid #24536A;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #8FAAB8;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .site-footer {
+        padding: 40px 20px 20px;
+    }
+
+}
