@@ -1,0 +1,106 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>
+&#x20;   \<meta charset="UTF-8">
+&#x20;   \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Mollies | Aquatic-Buddy</title>
+
+<link rel="stylesheet" href="css/style.css">
+```
+
+\</head>
+
+\<body>
+
+```
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Aquatic-Buddy">
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#fish">Our Fish</a></li>
+            <li><a href="index.html#fish">Available Fish</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+    <section class="fish-page-heading">
+
+        <h1>Our Mollies</h1>
+
+        <p>
+            Discover our beautiful home-bred mollies,
+            raised with care and attention.
+        </p>
+
+    </section>
+
+    <section class="molly-listing">
+
+        <div class="molly-image">
+            <img src="images/fish/mollies.jpg" alt="Colourful home-bred mollies">
+        </div>
+
+        <div class="molly-details">
+
+            <h2>Beautiful Home-Bred Mollies</h2>
+
+            <p>
+                Our mollies bring colour, movement and personality
+                to your aquarium. Each fish is raised with care
+                in a home environment.
+            </p>
+
+            <div class="fish-availability">
+                <strong>Availability:</strong>
+                Please enquire
+            </div>
+
+            <div class="molly-price">
+                Price on enquiry
+            </div>
+
+            <a class="enquire-button"
+                href="mailto:YOUR-EMAIL@example.com?subject=Molly%20Enquiry">
+                Enquire About Mollies
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+
+        const isOpen = navLinks.classList.contains("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+</script>
+```
+
+\</body> \</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aquatic-Buddy | Home-Bred Fish</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+    <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Aquatic-Buddy">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Our Fish</a></li>
+        <li><a href="#">Available Fish</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+</nav>
+    </header>
+
+
+    <!-- Main Website Content -->
+    <main>
+
+        <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Bringing Colour to Your Aquarium</h1>
+
+            <p>
+                Discover beautiful home-bred fish,
+                raised with care and passion.
+            </p>
+
+            <a href="#" class="hero-button">
+                Explore Our Fish
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Featured Fish Section -->
+    <section class="featured-fish" id="fish"></section>
+
+<!-- Guppies -->
+<div class="fish-card">
+    <img src="images/fish/guppies.jpg" alt="Guppies">
+
+    <div class="fish-info">
+        <h3>Guppies</h3>
+        <p>Beautiful, colourful guppies, home-bred with care.</p>
+        <span class="price">Price on enquiry</span>
+        <a href="guppies.html" class="enquire-button">
+    View Guppies
+</a>
+        <a class="enquire-button"
+   href="mailto:detuk1534@gmail.com?subject=Enquiry%20about%20Guppies">
+   Enquire Now
+</a>
+    </div>
+</div>
+
+
+<!-- Platies -->
+<div class="fish-card">
+    <img src="images/fish/platies.jpg" alt="Platies">
+
+    <div class="fish-info">
+        <h3>Platies</h3>
+        <p>Colourful and lively additions to your aquarium.</p>
+        <span class="price">Price on enquiry</span>
+        <a href="platies.html" class="enquire-button">
+    View Platies    
+</a>
+        <a class="enquire-button"
+   href="mailto:detuk1534@gmail.com?subject=Enquiry%20about%20Platies">
+   Enquire Now
+</a>
+    </div>
+</div>
+
+
+<!-- Mollies -->
+<div class="fish-card">
+    <img src="images/fish/mollies.jpg" alt="Mollies">
+
+    <div class="fish-info">
+        <h3>Mollies</h3>
+        <p>Beautiful mollies in a variety of colours.</p>
+        <span class="price">Price on enquiry</span>
+        <a href="mollies.html" class="enquire-button">
+    View Mollies    
+</a>
+        <a class="enquire-button"
+   href="mailto:detuk1534@gmail.com?subject=Enquiry%20about%20Mollies">
+   Enquire Now
+</a>
+    </div>
+</div>
+
+
+<!-- Bettas -->
+<div class="fish-card">
+    <img src="images/fish/bettas.jpg" alt="Betta fish">
+
+    <div class="fish-info">
+        <h3>Bettas</h3>
+        <p>Stunning bettas with beautiful colours and fins.</p>
+        <span class="price">Price on enquiry</span>
+        <a href="bettas.html" class="enquire-button">
+    View Bettas
+</a>
+        <a class="enquire-button"
+   href="mailto:detuk1534@gmail.com?subject=Enquiry%20about%20Bettas">
+   Enquire Now
+</a>
+    </div>
+</div>
+
+
+<!-- Shrimp -->
+<div class="fish-card">
+    <img src="images/fish/shrimp.jpg" alt="Freshwater shrimp">
+
+    <div class="fish-info">
+        <h3>Freshwater Shrimp</h3>
+        <p>Fascinating little additions to planted aquariums.</p>
+        <span class="price">Price on enquiry</span>
+        <a href="shrimp.html" class="enquire-button">
+    View Shrimp
+</a>
+        <a class="enquire-button"
+   href="mailto:detuk1534@gmail.com?subject=Enquiry%20about%20Shrimp">
+   Enquire Now
+</a>
+    </div>
+</div>
+    </main>
+
+    <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+
+        const isOpen = navLinks.classList.contains("active");
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+</script>
+</body>
+</html>

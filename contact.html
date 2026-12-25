@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Aquatic-Buddy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Aquatic-Buddy">
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#fish">Our Fish</a></li>
+                <li><a href="index.html#fish">Available Fish</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contact-section">
+
+            <div class="contact-heading">
+                <h1>Get in Touch</h1>
+
+                <p>
+                    Interested in our beautiful home-bred fish?
+                    We'd love to hear from you.
+                </p>
+            </div>
+
+            <div class="contact-box">
+
+                <h2>Send Us an Enquiry</h2>
+
+                <form action="mailto:YOUR-EMAIL@example.com"
+                    method="post" enctype="text/plain">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="Name"
+                        placeholder="Enter your name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="Email"
+                        placeholder="Enter your email" required>
+
+                    <label for="fish">Which fish are you interested in?</label>
+                    <select id="fish" name="Fish">
+                        <option value="General enquiry">General enquiry</option>
+                        <option value="Guppies">Guppies</option>
+                        <option value="Platies">Platies</option>
+                        <option value="Mollies">Mollies</option>
+                        <option value="Bettas">Bettas</option>
+                        <option value="Shrimp">Shrimp</option>
+                    </select>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="Message"
+                        rows="6" placeholder="How can we help?"
+                        required></textarea>
+
+                    <button type="submit">Send Enquiry</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const navLinks = document.getElementById("nav-links");
+
+        menuToggle.addEventListener("click", function () {
+            navLinks.classList.toggle("active");
+
+            const isOpen = navLinks.classList.contains("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });
+    </script>
+
+</body>
+</html>
